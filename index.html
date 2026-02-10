@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <link rel="stylesheet" href="n.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/icons/Device/phone-fill.svg">
+    <style>
+       *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:sans-serif;
+}
+
+body{
+     background-image: url(6.png);
+background:#388a336d;
+color:white;
+}
+
+header{
+     background-image: url(6.png);
+}
+
+/* NAVBAR */
+
+.navbar{
+  
+padding:15px 30px;
+}
+
+.navbar ul{
+display:flex;
+justify-content:center;
+gap:20px;
+list-style:none;
+flex-wrap:wrap;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+.navbar a.active{
+color:#00ffd5;
+}
+
+
+/* MAIN SECTION */
+
+.rightbox{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px;
+gap:40px;
+min-height:100vh;
+ background-image: url(6.png);
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+ 
+}
+
+
+
+/* TEXT */
+
+.name h1{
+font-size:70px;
+margin:10px 20rem;
+color: #00ffa6;
+text-decoration: underline;
+}
+
+.name h3{
+font-size: 30px;
+color:#00ffd5;
+margin-bottom:20px;
+margin:10px 20rem;
+}
+
+.info p{
+    
+margin:10px 20rem;
+font-size:18px;
+}
+
+.info i{
+/* margin-right:10px; */
+color:#00ffa6;
+}
+
+
+/* ================== */
+/* MOBILE RESPONSIVE */
+/* ================== */
+
+@media(max-width:900px){
+
+.rightbox{
+flex-direction:column;
+text-align:center;
+padding:40px 20px;
+}
+
+.name h1{
+font-size:35px;
+}
+
+.img img{
+width:250px;
+}
+
+}
+ </style>
+
+</head>
+
+
+<body>
+    <header class="navbar">
+        <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skill.html">Skill</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contant.html">Contact</a></li>
+        </ul>
+    </header>
+    <section class="rightbox">
+        <div class="name">
+            
+            <h1>NISHA</h1>
+            <h3>web developer</h3>
+            <div class="info">
+                <p><i class="fa-sharp fa-solid fa-envelope"></i>&nbsp;&nbsp;&nbsp;&nbsp;nishagoshwami18@gmail.com</p>
+                <p><i class="fa-sharp fa-solid fa-phone"></i>&nbsp;&nbsp;&nbsp;&nbsp;+9569845213</p>
+                <p><i class="fa-solid fa-location-dot"></i>&nbsp;&nbsp;&nbsp;&nbsp; kirari suleman nagar delhi-110086</p>
+            </div>
+        </div>
+        
+    </section>
+</body>
+
+
+</html>
